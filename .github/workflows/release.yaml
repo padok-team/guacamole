@@ -50,6 +50,4 @@ jobs:
           args: release --clean
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          # This token was created by cterence on 20/10/2023 to allow goreleaser to push to the homebrew tap
-          # Read : https://goreleaser.com/errors/resource-not-accessible-by-integration/#learning-more
           HOMEBREW_PAT: ${{ secrets.HOMEBREW_PAT }}
